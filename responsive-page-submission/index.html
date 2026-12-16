@@ -1,0 +1,92 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Responsive workshop schedule and session information.">
+  <title>Workshop Schedule</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Workshop Hub</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Learn • Practice • Connect</p>
+        <h1 id="page-title">Upcoming Workshop Schedule</h1>
+        <p>Explore the sessions, find your room, and see who is facilitating each workshop.</p>
+      </div>
+
+      <img
+        class="banner"
+        src="workshop-banner.png"
+        alt="People taking part in a collaborative workshop">
+    </section>
+
+    <section id="schedule" class="schedule-section" aria-labelledby="schedule-title">
+      <h2 id="schedule-title">Session timetable</h2>
+      <p class="section-intro">All essential session details are listed below.</p>
+
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable workshop timetable">
+        <table>
+          <caption>Workshop sessions and facilitators</caption>
+          <thead>
+            <tr>
+              <th scope="col">Time</th>
+              <th scope="col">Topic</th>
+              <th scope="col">Room</th>
+              <th scope="col">Facilitator</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>09:00–10:00</td>
+              <td>Getting started with web design</td>
+              <td>Room 1</td>
+              <td>Amara Okafor</td>
+            </tr>
+            <tr>
+              <td>10:30–11:30</td>
+              <td>Building accessible pages</td>
+              <td>Room 2</td>
+              <td>Daniel Mensah</td>
+            </tr>
+            <tr>
+              <td>12:00–13:00</td>
+              <td>Responsive layouts in practice</td>
+              <td>Room 1</td>
+              <td>Leila Hassan</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="about" class="info-section">
+      <h2>About the workshops</h2>
+      <p>Practical sessions help participants build skills through guided activities and discussion.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <p>Questions? Contact the workshop team at
+        <a href="mailto:hello@example.com">hello@example.com</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
